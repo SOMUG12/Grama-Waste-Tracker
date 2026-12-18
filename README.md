@@ -59,9 +59,3 @@ git clone https://github.com/SOMUG12/Grama-Waste-Tracker.git
 2. Open the project in Android Studio.
 3. Configure Firebase and Google Maps API credentials.
 4. Sync Gradle and run the application.
-
-## Future Enhancements
-
-- AI-based waste classification.
-- Intelligent collection route optimization.
-- Predictive waste collection planning.
